@@ -11,7 +11,7 @@ public class Basic {
         int[][] edges= { {0,1},{0,3}, {1,4},{3,4},{4,2}};
     
 
-    for(int i=0;i<edges.length;i++){
+      for(int i=0;i<edges.length;i++){
 
         int u= edges[i][0];
         int v= edges[i][1];
